@@ -16,6 +16,6 @@ contract Deploy is Script {
         s = new ScopeStake(vm.envAddress("OWNER"), vm.envOr("COOLDOWN", uint256(7 days)));
         vm.stopBroadcast();
         console2.log("ScopeStake:", address(s));
-        console2.log("After $SCOPE launches: cast send <ScopeStake> 'setToken(address)' <token> --account deployer --rpc-url elysium");
+        console2.log("After $SCOPE launches: cast send <ScopeStake> 'setToken(address)' <token> --account <your keystore> --rpc-url elysium");
     }
 }

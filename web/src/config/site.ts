@@ -16,7 +16,7 @@ export const SITE = {
     /** Montra's launch contract (launches through it are labelled Montra). */
     montraLauncher: "0x38d3ef3a06d18fa3286fb5deafe611be725fcd15" as `0x${string}`,
     /** ScopeStake (contracts/script/Deploy.s.sol). Empty = everyone gets the live feed. */
-    stake: "" as `0x${string}` | "",
+    stake: "0x26D0595F820778280DaA8ee7d28dDdE71a798Ec1" as `0x${string}` | "",
     /** The $SCOPE token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
